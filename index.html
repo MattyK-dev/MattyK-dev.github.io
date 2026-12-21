@@ -6,21 +6,38 @@
   <title>Matthew Kershaw · Senior Software Engineer</title>
   <meta name="description" content="Matthew Kershaw: senior backend engineer building cloud-native, AI and fintech systems with TypeScript, Python and Java on GCP.">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c1015" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Matthew Kershaw · Senior Software Engineer">
+  <meta property="og:description" content="Backend systems that have to be right: money movement, on-chain settlement and AI workflows, on GCP.">
+  <meta property="og:url" content="https://mattyk-dev.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+<svg width="0" height="0" class="sprite" aria-hidden="true">
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></symbol>
+  <symbol id="i-ledger" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z"/><path d="M19 15.5c.25 1.6 1 2.35 2.5 2.5-1.5.15-2.25.9-2.5 2.5-.25-1.6-1-2.35-2.5-2.5 1.5-.15 2.25-.9 2.5-2.5Z"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4.25 4.25 0 0 1-.5 8.5H7Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 16 8M9 8h7v7"/></symbol>
+</svg>
+
 <header class="hero">
   <div class="wrap">
+    <div class="badge" aria-hidden="true">MK</div>
     <p class="eyebrow">Senior Software Engineer · Backend, Cloud &amp; AI</p>
     <h1>Matthew Kershaw</h1>
     <p class="lead">I design and build backend systems that have to be right: money movement, on-chain
       settlement and AI workflows, on GCP, owned from the first commit to production.</p>
-    <p class="meta">Pretoria, South Africa · working remotely with teams in Europe</p>
+    <p class="meta"><span class="dot" aria-hidden="true"></span>Pretoria, South Africa · working remotely with teams in Europe</p>
     <nav class="links" aria-label="Profiles">
-      <a href="https://www.linkedin.com/in/matthew-kershaw-08a277173">LinkedIn</a>
-      <a href="https://github.com/MattyK-dev">GitHub</a>
-      <a href="mailto:kershawmd@outlook.com">Email</a>
+      <a class="btn btn-primary" href="mailto:kershawmd@outlook.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+      <a class="btn" href="https://www.linkedin.com/in/matthew-kershaw-08a277173">LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+      <a class="btn" href="https://github.com/MattyK-dev">GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
     </nav>
   </div>
 </header>
@@ -42,21 +59,25 @@
     <h2>What I work on</h2>
     <div class="cards">
       <article>
+        <svg class="card-icon" aria-hidden="true"><use href="#i-layers"/></svg>
         <h3>Backend architecture</h3>
         <p>NestJS modular monoliths with DDD, Result-typed errors, and module boundaries enforced by lint.
           REST/OpenAPI, and GraphQL where it fits.</p>
       </article>
       <article>
+        <svg class="card-icon" aria-hidden="true"><use href="#i-ledger"/></svg>
         <h3>Fintech &amp; on-chain</h3>
         <p>Idempotent ledgers, reconciliation, SEPA payouts, custodial wallets, and Solidity pools and
           tokens on Polygon.</p>
       </article>
       <article>
+        <svg class="card-icon" aria-hidden="true"><use href="#i-spark"/></svg>
         <h3>Applied AI</h3>
         <p>LangGraph agents, RAG over vector stores, spreadsheet agents with sandboxed execution, and
           evals. The model plans; deterministic tools do the maths.</p>
       </article>
       <article>
+        <svg class="card-icon" aria-hidden="true"><use href="#i-cloud"/></svg>
         <h3>Cloud &amp; DevOps</h3>
         <p>GCP (Cloud Run, Functions, Scheduler, Cloud SQL, Secret Manager), GitHub Actions CI/CD,
           Docker, and Nx monorepos.</p>
@@ -67,52 +88,66 @@
   <section id="experience">
     <h2>Experience</h2>
 
-    <article class="job">
-      <div class="job-head">
-        <h3>Senior Software Engineer · Santa Technologies Ltd. &amp; Myron AG</h3>
-        <span class="when">Jul 2023 – present · Germany (remote)</span>
-      </div>
-      <p>I set up every repository, design the architecture, write most of the backend and own all
-        CI/CD and DevOps for two sister products. I also turn product ideas from the founders into
-        requirements, issues and a delivery plan.</p>
-      <ul>
-        <li><strong>Myron (tokenised asset financing, live since 2026):</strong> led the rewrite from
-          Express and GraphQL to a NestJS DDD backend on PostgreSQL, and designed an idempotent
-          ledger for every blockchain write, with database-enforced deduplication and
-          scheduler-driven settlement. Also built the fiat ⇄ token settlement flow and a
-          Cloud Functions data pipeline that finances merchant assets on-chain.</li>
-        <li><strong>Wisebid (AI-assisted tendering):</strong> designed and built the Python AI service
-          (FastAPI, LangGraph), covering document agents, RAG over Pinecone and a tender-spreadsheet
-          agent. It has been in production for over a year and is used to win tenders worth millions
-          of euros. I also mentored an intern who helped build it.</li>
-      </ul>
-    </article>
+    <ol class="timeline">
+      <li class="job">
+        <div class="job-head">
+          <h3>Senior Software Engineer <span class="at">· Santa Technologies Ltd. &amp; Myron AG</span></h3>
+          <span class="when">Jul 2023 – present · Germany (remote)</span>
+        </div>
+        <p>I set up every repository, design the architecture, write most of the backend and own all
+          CI/CD and DevOps for two sister products. I also turn product ideas from the founders into
+          requirements, issues and a delivery plan.</p>
+        <ul>
+          <li><strong>Myron (tokenised asset financing, live since 2026):</strong> led the rewrite from
+            Express and GraphQL to a NestJS DDD backend on PostgreSQL, and designed an idempotent
+            ledger for every blockchain write, with database-enforced deduplication and
+            scheduler-driven settlement. Also built the fiat ⇄ token settlement flow and a
+            Cloud Functions data pipeline that finances merchant assets on-chain.</li>
+          <li><strong>Wisebid (AI-assisted tendering):</strong> designed and built the Python AI service
+            (FastAPI, LangGraph), covering document agents, RAG over Pinecone and a tender-spreadsheet
+            agent. It has been in production for over a year and is used to win tenders worth millions
+            of euros. I also mentored an intern who helped build it.</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies">
+          <li>NestJS</li><li>PostgreSQL</li><li>Solidity</li><li>Polygon</li><li>FastAPI</li><li>LangGraph</li><li>Pinecone</li><li>GCP</li>
+        </ul>
+      </li>
 
-    <article class="job">
-      <div class="job-head">
-        <h3>Software Engineer · Advance.io</h3>
-        <span class="when">Jan 2021 – Jun 2023 · Pretoria</span>
-      </div>
-      <ul>
-        <li>Sole full-time developer on a critical Java/SAP system. Moved it to a monolith and built a
-          query builder that cut complex SQL runs from hours to minutes or seconds.</li>
-        <li>Moved a Spring application from Basic Auth to JWT. Built IoT data pipelines on GCP Cloud
-          Functions and BigQuery dashboards.</li>
-      </ul>
-    </article>
+      <li class="job">
+        <div class="job-head">
+          <h3>Software Engineer <span class="at">· Advance.io</span></h3>
+          <span class="when">Jan 2021 – Jun 2023 · Pretoria</span>
+        </div>
+        <ul>
+          <li>Sole full-time developer on a critical Java/SAP system. Moved it to a monolith and built a
+            query builder that cut complex SQL runs from hours to minutes or seconds.</li>
+          <li>Moved a Spring application from Basic Auth to JWT. Built IoT data pipelines on GCP Cloud
+            Functions and BigQuery dashboards.</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies">
+          <li>Java</li><li>Spring</li><li>SAP</li><li>Cloud Functions</li><li>BigQuery</li>
+        </ul>
+      </li>
+    </ol>
   </section>
 
   <section id="education">
     <h2>Education</h2>
-    <p><strong>BSc (Hons) Computer Science</strong>, University of Pretoria, 2021<br>
-      <strong>BSc Computer Science</strong>, University of Pretoria, 2018–2020</p>
+    <dl class="edu">
+      <div><dt>BSc (Hons) Computer Science</dt><dd>University of Pretoria · 2021</dd></div>
+      <div><dt>BSc Computer Science</dt><dd>University of Pretoria · 2018–2020</dd></div>
+    </dl>
   </section>
 
   <section id="contact">
     <h2>Contact</h2>
-    <p>Open to conversations about backend, AI and fintech work.
-      <a href="mailto:kershawmd@outlook.com">kershawmd@outlook.com</a> or
-      <a href="https://www.linkedin.com/in/matthew-kershaw-08a277173">LinkedIn</a>.</p>
+    <div class="cta">
+      <p>Open to conversations about backend, AI and fintech work.</p>
+      <div class="links">
+        <a class="btn btn-primary" href="mailto:kershawmd@outlook.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>kershawmd@outlook.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/matthew-kershaw-08a277173">LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+    </div>
   </section>
 
 </main>
